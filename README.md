@@ -1,0 +1,3 @@
+## GitHub Code Graveyard: Rise & Fall of Open-Source
+
+Short project exploring and modeling the lifecycle of open-source repositories (Active, Abandoned, Archived) using the Kaggle dataset "The Code Graveyard: Rise and Fall of Open-Source". The analysis performs EDA, cleans and imputes metadata, clips numeric outliers, engineers date-based cyclic features, scales values, encodes categorical fields, selects informative features, balances classes with SMOTE, and trains baseline models (Logistic Regression, Random Forest, SVM) with hyperparameter tuning. Outputs include classification reports, confusion matrices, and illustrative figures highlighting feature importance and class balance.
